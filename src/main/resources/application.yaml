@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: SpringAI-Demo
+  ai:
+#    bedrock:
+#      converse:
+#        chat:
+#          model: arn:aws:bedrock:ap-south-1:905418278107:inference-profile/apac.anthropic.claude-3-5-sonnet-20240620-v1:0
+#      aws:
+#        region: ${AWS_REGION}
+#        access-key: ${AWS_ACCESS_KEY}
+#        secret-key: ${AWS_SECRET_KEY}
+#    model:
+#      chat: bedrock-converse
+#logging:
+#  level:
+#    org.springframework.ai.chat.client.advisor: DEBUG
+
+
+#    openai:
+#      chat:
+#        model: docker.io/ai/gemma3:1B-F16
+#      base-url: http://localhost:12434/v1
+#      api-key: dummy-key
+    model:
+      chat: ollama
+    ollama:
+      chat:
+        model: llama3.2:3b
+server:
+  port: 8079
